@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0d;
+  --muted: #9ca3af;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, #0b0b0d 0%, #0f1724 100%);
+  font-family: Inter, system-ui, -apple-system, 'Helvetica Neue', Arial;
+  color: #e6e6e8;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+/* small utilities to match design */
+.card-bg { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border: 1px solid rgba(255,255,255,0.03); }
